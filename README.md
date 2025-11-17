@@ -91,8 +91,7 @@ List faz lista dos resultados coletados do ArrayList
 
 4 - Rodar Main.java
 
-
-5 - Usar o menu do console para operar o sistema
+e seja feliz :)
 
 
 
